@@ -4,7 +4,7 @@
 
 [![أحدث إصدار](https://img.shields.io/badge/أحدث_إصدار-v1.0.0-0C4A4E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Najmalwatary/Huwiyati-Releases/releases/latest)
 [![المنصة](https://img.shields.io/badge/Android-6.0%2B_(API_23)-14B8A6?style=for-the-badge)](#متطلبات-التشغيل-والتثبيت)
-[![الحجم](https://img.shields.io/badge/الحجم-62.25_MB-163252?style=for-the-badge)](#بيانات-الإصدار-الحالي)
+[![الحجم](https://img.shields.io/badge/الحجم-63.94_MB-163252?style=for-the-badge)](#بيانات-الإصدار-الحالي)
 
 > [!NOTE]
 > **ما هذا المستودع؟**
@@ -28,12 +28,12 @@
 
 | البند | القيمة |
 | :--- | :--- |
-| **رقم الإصدار** | `v1.0.0` (`Build 1`) |
+| **رقم الإصدار** | `v1.0.0` (`Build 2`) |
 | **اسم الملف** | `Huwiyati-v1.0.0.apk` |
-| **حجم الملف** | `62.25 MB` |
+| **حجم الملف** | `63.94 MB` |
 | **الحد الأدنى لنظام Android** | Android 6.0 (API 23) فأعلى |
 | **تاريخ النشر** | `2026-12-17` |
-| **بصمة التحقق (`SHA-256`)** | `7996B33DEBED7C912363AB700754D4A268F38905947FD7FB7E33A6C98BB5B16F` |
+| **بصمة التحقق (`SHA-256`)** | `D8EE503ECE5CAE8C937E124DED50EB2E8E9222D07CF1545DEBB5D7A2370E22A8` |
 
 ---
 
